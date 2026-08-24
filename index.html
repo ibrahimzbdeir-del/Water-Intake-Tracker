@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Intake Tracker | Greenora</title>
+    <link rel="stylesheet" href="Water Intake Tracker.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="tracker">
+
+        <div class="logo">GREENORA</div>
+
+        <h1>Water Intake Tracker</h1>
+
+        <p class="description">
+            Track your daily water intake and stay hydrated.
+        </p>
+
+        <!-- Daily Goal -->
+
+        <div class="goal-section">
+
+            <label for="goal">
+                Daily Water Goal (ml)
+            </label>
+
+            <div class="goal-input">
+                <input
+                    type="number"
+                    id="goal"
+                    value="2000"
+                    min="250"
+                    step="250"
+                >
+
+                <button id="setGoal">
+                    Set Goal
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Progress -->
+
+        <div class="progress-section">
+
+            <div class="progress-circle">
+
+                <div class="circle-content">
+                    <strong id="percentage">0%</strong>
+                    <span>Completed</span>
+                </div>
+
+            </div>
+
+            <div class="amount">
+                <strong id="current">0</strong>
+                <span>ml consumed</span>
+            </div>
+
+            <p>
+                Goal:
+                <strong id="goalDisplay">2000</strong> ml
+            </p>
+
+        </div>
+
+        <!-- Add Water -->
+
+        <h2>Add Water</h2>
+
+        <div class="water-buttons">
+
+            <button data-amount="250">
+                +250 ml
+            </button>
+
+            <button data-amount="500">
+                +500 ml
+            </button>
+
+            <button data-amount="750">
+                +750 ml
+            </button>
+
+            <button data-amount="1000">
+                +1 L
+            </button>
+
+        </div>
+
+        <!-- Custom Amount -->
+
+        <div class="custom">
+
+            <input
+                type="number"
+                id="customAmount"
+                placeholder="Enter amount in ml"
+                min="1"
+            >
+
+            <button id="addCustom">
+                Add
+            </button>
+
+        </div>
+
+        <!-- Reset -->
+
+        <button id="reset" class="reset">
+            Reset Today's Progress
+        </button>
+
+        <p id="message">
+            Start tracking your water intake today.
+        </p>
+
+        <footer>
+            © 2026 Greenora | Smart Wellness Tools
+        </footer>
+
+    </div>
+
+</div>
+
+<script src="Water Intake Tracker.js"></script>
+
+</body>
+</html>
